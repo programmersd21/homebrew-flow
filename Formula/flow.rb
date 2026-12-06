@@ -11,7 +11,7 @@ class Flow < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/programmersd21/flow/releases/download/v0.4.4/flow_0.4.4_darwin_amd64.tar.gz"
-      sha256 "dfd45dc4c13a780f1226d64ca577ccb17a9b2e0d1a27cd63cdb55bf99bcea12d"
+      sha256 "6ff2877c314dbcc2f2dac69ff323023487b1de0e93b606ed23db188bdc3c5bd7"
 
       define_method(:install) do
         bin.install "flow"
@@ -19,7 +19,7 @@ class Flow < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/programmersd21/flow/releases/download/v0.4.4/flow_0.4.4_darwin_arm64.tar.gz"
-      sha256 "2983b83c4afdd878939dd02740db13a0bbeac4e2beb6aa95d8a1c7ff6f36471e"
+      sha256 "ac5a95e82d438c57dcd20f997350b6a06767fd1c417db660ef03457122e1ec9c"
 
       define_method(:install) do
         bin.install "flow"
@@ -30,14 +30,14 @@ class Flow < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/programmersd21/flow/releases/download/v0.4.4/flow_0.4.4_linux_amd64.tar.gz"
-      sha256 "4c2bf2ed1de29165ab1ce034b0a3c09f7b4ccec988bda7a3e24c690b8e06be01"
+      sha256 "9f54fd7330b480716f2e3804cc01a580abfb5b6d7fd6a8d955be55de29f03cf7"
       define_method(:install) do
         bin.install "flow"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/programmersd21/flow/releases/download/v0.4.4/flow_0.4.4_linux_arm64.tar.gz"
-      sha256 "c96ff029c49822066fd88b76426a9113b04c78a604b4ce64209658d987902cc2"
+      sha256 "842d112d9a682cca68189b0fb36234d5df3da90ffb08e85b05133b7c25a35b0a"
       define_method(:install) do
         bin.install "flow"
       end
