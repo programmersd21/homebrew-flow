@@ -5,21 +5,21 @@
 class Flow < Formula
   desc "Real-time network bandwidth monitor for the terminal"
   homepage "https://github.com/programmersd21/flow"
-  version "0.4.4"
+  version "1.0.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/programmersd21/flow/releases/download/v0.4.4/flow_0.4.4_darwin_amd64.tar.gz"
-      sha256 "6ff2877c314dbcc2f2dac69ff323023487b1de0e93b606ed23db188bdc3c5bd7"
+      url "https://github.com/programmersd21/flow/releases/download/v1.0.0/flow_1.0.0_darwin_amd64.tar.gz"
+      sha256 "3c3e8da2e7f480172eaa99b448088c5cd7a7842e9b01c605ee7816cb90e38ab2"
 
       define_method(:install) do
         bin.install "flow"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/programmersd21/flow/releases/download/v0.4.4/flow_0.4.4_darwin_arm64.tar.gz"
-      sha256 "ac5a95e82d438c57dcd20f997350b6a06767fd1c417db660ef03457122e1ec9c"
+      url "https://github.com/programmersd21/flow/releases/download/v1.0.0/flow_1.0.0_darwin_arm64.tar.gz"
+      sha256 "0c47afc08aef76fe24cc7f02943ea11f8623004daa9d99b19bba9168d6270554"
 
       define_method(:install) do
         bin.install "flow"
@@ -29,15 +29,15 @@ class Flow < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/programmersd21/flow/releases/download/v0.4.4/flow_0.4.4_linux_amd64.tar.gz"
-      sha256 "9f54fd7330b480716f2e3804cc01a580abfb5b6d7fd6a8d955be55de29f03cf7"
+      url "https://github.com/programmersd21/flow/releases/download/v1.0.0/flow_1.0.0_linux_amd64.tar.gz"
+      sha256 "a88c272001b71744ff07eb10095ac8da3d0d66048493c69fd3292c1c245d83c3"
       define_method(:install) do
         bin.install "flow"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/programmersd21/flow/releases/download/v0.4.4/flow_0.4.4_linux_arm64.tar.gz"
-      sha256 "842d112d9a682cca68189b0fb36234d5df3da90ffb08e85b05133b7c25a35b0a"
+      url "https://github.com/programmersd21/flow/releases/download/v1.0.0/flow_1.0.0_linux_arm64.tar.gz"
+      sha256 "f3cbcefb806e6548ad482a479a237470e285e05003fc2d744f3d2f2b8663d9a8"
       define_method(:install) do
         bin.install "flow"
       end
